@@ -237,6 +237,7 @@
 - [BraveGPT](https://github.com/kudoai/bravegpt) - Brave Search bot.
 - [GoogleGPT](https://www.googlegpt.io) - Google Search bot.
 - [OpenClaw](https://github.com/openclaw/openclaw) - Self-hosted multi-channel bot bridging Claude to WhatsApp, Telegram, Discord, Slack, and more.
+- [GolemBot](https://github.com/0xranx/golembot) - Unified AI assistant framework wrapping Codex, Claude Code, Cursor, and OpenCode. Connects coding agents to Slack, Telegram, Discord, Feishu, DingTalk, and WeCom.
 
 ## Integrations
 
